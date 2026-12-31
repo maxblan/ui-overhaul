@@ -69,7 +69,7 @@ local reopen_line = nil ---@type Engine.Entity? line to select on the next step,
 ---@param param uo.gui.lvm_tweaks.DuplicateParam
 local function confirm_clone(original_fire, src, param)
 	local count = #param.vehicleEntities
-	local text = nGetText("Clone Selected Vehicle", "Clone Selected Vehicles", count)
+	local text = _("Clone Selected Vehicles")
 	param.addFeedback(string.format("%s (%d)", text, count), "Question", {
 		onAccept = function()
 			param.uioConfirmed = true
